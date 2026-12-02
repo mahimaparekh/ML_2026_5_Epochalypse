@@ -48,13 +48,6 @@ See `LICENSE` (inherited from the original project). Code released for academic/
 	<tbody>
 		<tr>
             <td align="center">
-                <a href="https://github.com/Aagam41">
-                    <img src="https://avatars.githubusercontent.com/u/58718250?v=4" width="100;" alt="Aagam41"/>
-                    <br />
-                    <sub><b>Aagam41</b></sub>
-                </a>
-            </td>
-            <td align="center">
                 <a href="https://github.com/mahimaparekh">
                     <img src="https://avatars.githubusercontent.com/u/68003035?v=4" width="100;" alt="mahimaparekh"/>
                     <br />
@@ -62,10 +55,10 @@ See `LICENSE` (inherited from the original project). Code released for academic/
                 </a>
             </td>
             <td align="center">
-                <a href="https://github.com/vanshlilani">
-                    <img src="https://avatars.githubusercontent.com/u/174879997?v=4" width="100;" alt="vanshlilani"/>
+                <a href="https://github.com/Aagam41">
+                    <img src="https://avatars.githubusercontent.com/u/58718250?v=4" width="100;" alt="Aagam41"/>
                     <br />
-                    <sub><b>vanshlilani</b></sub>
+                    <sub><b>Aagam41</b></sub>
                 </a>
             </td>
 		</tr>
